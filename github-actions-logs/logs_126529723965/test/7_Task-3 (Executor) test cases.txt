@@ -1,0 +1,23 @@
+﻿2026-12-02T01:07:29.7241277Z ##[group]Run pytest -v tests/test_executor.py
+2026-12-02T01:07:29.7241499Z [36;1mpytest -v tests/test_executor.py[0m
+2026-12-02T01:07:29.7271161Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:29.7271309Z env:
+2026-12-02T01:07:29.7271475Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7271722Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:29.7271961Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272179Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272389Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272605Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:29.7272789Z ##[endgroup]
+2026-12-02T01:07:29.8369835Z ============================= test session starts ==============================
+2026-12-02T01:07:29.8370495Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+2026-12-02T01:07:29.8371117Z cachedir: .pytest_cache
+2026-12-02T01:07:29.8371410Z rootdir: /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:30.0528959Z collecting ... collected 4 items
+2026-12-02T01:07:30.0529280Z 
+2026-12-02T01:07:30.0548335Z tests/test_executor.py::test_load_text_files PASSED                      [ 25%]
+2026-12-02T01:07:30.0579147Z tests/test_executor.py::test_map_differences_to_rules PASSED             [ 50%]
+2026-12-02T01:07:30.0695459Z tests/test_executor.py::test_run_hadolint PASSED                         [ 75%]
+2026-12-02T01:07:30.0988655Z tests/test_executor.py::test_write_csv PASSED                            [100%]
+2026-12-02T01:07:30.0989065Z 
+2026-12-02T01:07:30.0989214Z ============================== 4 passed in 0.24s ===============================

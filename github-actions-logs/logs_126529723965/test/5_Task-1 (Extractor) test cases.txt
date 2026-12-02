@@ -1,0 +1,25 @@
+﻿2026-12-02T01:07:29.3247199Z ##[group]Run pytest -v tests/test_extractor.py
+2026-12-02T01:07:29.3247464Z [36;1mpytest -v tests/test_extractor.py[0m
+2026-12-02T01:07:29.3276426Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:29.3276569Z env:
+2026-12-02T01:07:29.3276724Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3276977Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:29.3277219Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277434Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277651Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277874Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:29.3278082Z ##[endgroup]
+2026-12-02T01:07:29.5038369Z ============================= test session starts ==============================
+2026-12-02T01:07:29.5039271Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+2026-12-02T01:07:29.5039870Z cachedir: .pytest_cache
+2026-12-02T01:07:29.5040173Z rootdir: /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:29.5228961Z collecting ... collected 6 items
+2026-12-02T01:07:29.5229266Z 
+2026-12-02T01:07:29.5245964Z tests/test_extractor.py::test_load_documents_validation PASSED           [ 16%]
+2026-12-02T01:07:29.5249137Z tests/test_extractor.py::test_build_zero_shot_prompt PASSED              [ 33%]
+2026-12-02T01:07:29.5252326Z tests/test_extractor.py::test_build_few_shot_prompt PASSED               [ 50%]
+2026-12-02T01:07:29.5255569Z tests/test_extractor.py::test_build_chain_of_thought_prompt PASSED       [ 66%]
+2026-12-02T01:07:29.5275229Z tests/test_extractor.py::test_extract_kdes PASSED                        [ 83%]
+2026-12-02T01:07:29.5388896Z tests/test_extractor.py::test_log_llm_output PASSED                      [100%]
+2026-12-02T01:07:29.5389211Z 
+2026-12-02T01:07:29.5389358Z ============================== 6 passed in 0.03s ===============================

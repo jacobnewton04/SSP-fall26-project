@@ -1,0 +1,53 @@
+﻿2026-12-02T01:07:20.7578720Z ##[group]Run python -m pip install --upgrade pip
+2026-12-02T01:07:20.7579154Z [36;1mpython -m pip install --upgrade pip[0m
+2026-12-02T01:07:20.7579435Z [36;1mpip install pypdf PyYAML pandas pytest[0m
+2026-12-02T01:07:20.7649036Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:20.7649465Z env:
+2026-12-02T01:07:20.7649863Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7651718Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:20.7652513Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7652978Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7654221Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7654735Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:20.7656037Z ##[endgroup]
+2026-12-02T01:07:21.4220687Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+2026-12-02T01:07:21.9017572Z Collecting pypdf
+2026-12-02T01:07:21.9650650Z   Downloading pypdf-7.2.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-02T01:07:22.0127570Z Collecting PyYAML
+2026-12-02T01:07:22.0284374Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-02T01:07:22.1347520Z Collecting pandas
+2026-12-02T01:07:22.1501406Z   Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-02T01:07:22.1874891Z Collecting pytest
+2026-12-02T01:07:22.2039731Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-02T01:07:22.3660642Z Collecting numpy>=2.0.2 (from pandas)
+2026-12-02T01:07:22.3819345Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-02T01:07:22.4158909Z Collecting python-dateutil>=2.9.0 (from pandas)
+2026-12-02T01:07:22.4311996Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-02T01:07:22.4527048Z Collecting iniconfig>=2 (from pytest)
+2026-12-02T01:07:22.4678744Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-12-02T01:07:22.4898784Z Collecting packaging>=24 (from pytest)
+2026-12-02T01:07:22.5048290Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-02T01:07:22.5407429Z Collecting pluggy<2,>=1.6 (from pytest)
+2026-12-02T01:07:22.5565300Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-12-02T01:07:22.5804448Z Collecting pygments>=2.15 (from pytest)
+2026-12-02T01:07:22.5963312Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T01:07:22.6271237Z Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+2026-12-02T01:07:22.6525155Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-02T01:07:22.6703399Z Downloading pypdf-7.2.0-py3-none-any.whl (428 kB)
+2026-12-02T01:07:22.7343208Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-02T01:07:22.7571754Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 31.5 MB/s  0:00:00
+2026-12-02T01:07:22.7773526Z Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+2026-12-02T01:07:22.9048464Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 94.5 MB/s  0:00:00
+2026-12-02T01:07:22.9207177Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+2026-12-02T01:07:22.9388034Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-12-02T01:07:22.9569191Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-12-02T01:07:22.9747566Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-02T01:07:23.1028842Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 122.5 MB/s  0:00:00
+2026-12-02T01:07:23.1192818Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-02T01:07:23.1451797Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-02T01:07:23.1509194Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 269.4 MB/s  0:00:00
+2026-12-02T01:07:23.1681650Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-02T01:07:23.1857627Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-02T01:07:23.2684918Z Installing collected packages: tzdata, PyYAML, pypdf, pygments, pluggy, packaging, numpy, iniconfig, python-dateutil, pytest, pandas
+2026-12-02T01:07:29.2621938Z 
+2026-12-02T01:07:29.2633457Z Successfully installed PyYAML-6.0.4 iniconfig-2.3.1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pluggy-1.7.0 pygments-2.21.0 pypdf-7.2.0 pytest-9.2.0 python-dateutil-4.0.0 tzdata-2026.6

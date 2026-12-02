@@ -1,0 +1,34 @@
+﻿2026-12-02T01:07:17.9302879Z Current runner version: '2.338.2'
+2026-12-02T01:07:17.9321650Z ##[group]Runner Image Provisioner
+2026-12-02T01:07:17.9322313Z Hosted Compute Agent
+2026-12-02T01:07:17.9322678Z Version: 20261111.635
+2026-12-02T01:07:17.9323096Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T01:07:17.9323590Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T01:07:17.9324010Z Worker ID: {2e49d7d7-68bc-4e33-907e-55eff748b327}
+2026-12-02T01:07:17.9324474Z Region: centralus
+2026-12-02T01:07:17.9324820Z Cloud: Azure
+2026-12-02T01:07:17.9325210Z ##[endgroup]
+2026-12-02T01:07:17.9326104Z ##[group]Operating System
+2026-12-02T01:07:17.9326476Z Ubuntu
+2026-12-02T01:07:17.9326849Z 26.04.1
+2026-12-02T01:07:17.9327172Z LTS
+2026-12-02T01:07:17.9327485Z ##[endgroup]
+2026-12-02T01:07:17.9327898Z ##[group]Runner Image
+2026-12-02T01:07:17.9328266Z Image: ubuntu-26.04
+2026-12-02T01:07:17.9328640Z Version: 20261122.9.1
+2026-12-02T01:07:17.9329268Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-02T01:07:17.9330361Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-02T01:07:17.9331143Z ##[endgroup]
+2026-12-02T01:07:17.9331921Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T01:07:17.9333368Z Contents: read
+2026-12-02T01:07:17.9334060Z Metadata: read
+2026-12-02T01:07:17.9334406Z Packages: read
+2026-12-02T01:07:17.9334837Z ##[endgroup]
+2026-12-02T01:07:17.9336234Z Secret source: Actions
+2026-12-02T01:07:17.9336770Z Cache mode: write
+2026-12-02T01:07:17.9337312Z Prepare workflow directory
+2026-12-02T01:07:17.9549745Z Prepare all required actions
+2026-12-02T01:07:17.9596288Z Getting action download info
+2026-12-02T01:07:18.2834094Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-02T01:07:18.3596855Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-02T01:07:18.5483618Z Complete job name: test

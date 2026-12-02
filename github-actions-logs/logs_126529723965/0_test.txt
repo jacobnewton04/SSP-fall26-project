@@ -1,0 +1,263 @@
+﻿2026-12-02T01:07:17.9303570Z Current runner version: '2.338.2'
+2026-12-02T01:07:17.9321672Z ##[group]Runner Image Provisioner
+2026-12-02T01:07:17.9322315Z Hosted Compute Agent
+2026-12-02T01:07:17.9322680Z Version: 20261111.635
+2026-12-02T01:07:17.9323099Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T01:07:17.9323592Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T01:07:17.9324012Z Worker ID: {2e49d7d7-68bc-4e33-907e-55eff748b327}
+2026-12-02T01:07:17.9324475Z Region: centralus
+2026-12-02T01:07:17.9324822Z Cloud: Azure
+2026-12-02T01:07:17.9325211Z ##[endgroup]
+2026-12-02T01:07:17.9326106Z ##[group]Operating System
+2026-12-02T01:07:17.9326478Z Ubuntu
+2026-12-02T01:07:17.9326851Z 26.04.1
+2026-12-02T01:07:17.9327173Z LTS
+2026-12-02T01:07:17.9327487Z ##[endgroup]
+2026-12-02T01:07:17.9327899Z ##[group]Runner Image
+2026-12-02T01:07:17.9328268Z Image: ubuntu-26.04
+2026-12-02T01:07:17.9328642Z Version: 20261122.9.1
+2026-12-02T01:07:17.9329442Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-02T01:07:17.9330364Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-02T01:07:17.9331145Z ##[endgroup]
+2026-12-02T01:07:17.9331923Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T01:07:17.9333374Z Contents: read
+2026-12-02T01:07:17.9334062Z Metadata: read
+2026-12-02T01:07:17.9334408Z Packages: read
+2026-12-02T01:07:17.9334838Z ##[endgroup]
+2026-12-02T01:07:17.9336238Z Secret source: Actions
+2026-12-02T01:07:17.9336772Z Cache mode: write
+2026-12-02T01:07:17.9337314Z Prepare workflow directory
+2026-12-02T01:07:17.9549770Z Prepare all required actions
+2026-12-02T01:07:17.9596308Z Getting action download info
+2026-12-02T01:07:18.2834133Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-02T01:07:18.3596911Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-02T01:07:18.5483668Z Complete job name: test
+2026-12-02T01:07:18.6069152Z ##[group]Run actions/checkout@v4
+2026-12-02T01:07:18.6069600Z with:
+2026-12-02T01:07:18.6069881Z   repository: jacobnewton04/SSP-fall26-project
+2026-12-02T01:07:18.6072190Z   token: ***
+2026-12-02T01:07:18.6072435Z   ssh-strict: true
+2026-12-02T01:07:18.6072688Z   ssh-user: git
+2026-12-02T01:07:18.6072945Z   persist-credentials: true
+2026-12-02T01:07:18.6073224Z   clean: true
+2026-12-02T01:07:18.6073490Z   sparse-checkout-cone-mode: true
+2026-12-02T01:07:18.6073786Z   fetch-depth: 1
+2026-12-02T01:07:18.6074039Z   fetch-tags: false
+2026-12-02T01:07:18.6074294Z   show-progress: true
+2026-12-02T01:07:18.6074555Z   lfs: false
+2026-12-02T01:07:18.6074791Z   submodules: false
+2026-12-02T01:07:18.6075055Z   set-safe-directory: true
+2026-12-02T01:07:18.6075344Z   allow-unsafe-pr-checkout: false
+2026-12-02T01:07:18.6075713Z ##[endgroup]
+2026-12-02T01:07:18.8501025Z Syncing repository: jacobnewton04/SSP-fall26-project
+2026-12-02T01:07:18.8502780Z ##[group]Getting Git version info
+2026-12-02T01:07:18.8503317Z Working directory is '/home/runner/work/SSP-fall26-project/SSP-fall26-project'
+2026-12-02T01:07:18.8503944Z [command]/usr/bin/git version
+2026-12-02T01:07:18.8524654Z git version 2.56.1
+2026-12-02T01:07:18.8539311Z ##[endgroup]
+2026-12-02T01:07:18.8550241Z Temporarily overriding HOME='/home/runner/work/_temp/6d45f9b1-9aef-4a86-9b0d-2f8ca4e21335' before making global git config changes
+2026-12-02T01:07:18.8551607Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T01:07:18.8554126Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:18.8619304Z Deleting the contents of '/home/runner/work/SSP-fall26-project/SSP-fall26-project'
+2026-12-02T01:07:18.8621073Z ##[group]Initializing the repository
+2026-12-02T01:07:18.8624594Z [command]/usr/bin/git init /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:18.8728441Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T01:07:18.8729725Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T01:07:18.8730388Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T01:07:18.8731248Z hint: call:
+2026-12-02T01:07:18.8731648Z hint:
+2026-12-02T01:07:18.8732091Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T01:07:18.8732589Z hint:
+2026-12-02T01:07:18.8733035Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T01:07:18.8733667Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T01:07:18.8734266Z hint:
+2026-12-02T01:07:18.8734813Z hint: 	git branch -m <name>
+2026-12-02T01:07:18.8735370Z hint:
+2026-12-02T01:07:18.8736059Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T01:07:18.8741747Z Initialized empty Git repository in /home/runner/work/SSP-fall26-project/SSP-fall26-project/.git/
+2026-12-02T01:07:18.8754114Z [command]/usr/bin/git remote add origin https://github.com/jacobnewton04/SSP-fall26-project
+2026-12-02T01:07:18.8825346Z ##[endgroup]
+2026-12-02T01:07:18.8826100Z ##[group]Disabling automatic garbage collection
+2026-12-02T01:07:18.8828158Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T01:07:18.8875844Z ##[endgroup]
+2026-12-02T01:07:18.8876484Z ##[group]Setting up auth
+2026-12-02T01:07:18.8877133Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T01:07:18.8900108Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T01:07:18.9328942Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T01:07:18.9358939Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T01:07:18.9586021Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T01:07:18.9616797Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T01:07:18.9854811Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T01:07:18.9935688Z ##[endgroup]
+2026-12-02T01:07:18.9936751Z ##[group]Fetching the repository
+2026-12-02T01:07:18.9943506Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1bb0af21089171ddeca4529b280d2ebf0727cf47:refs/remotes/origin/main
+2026-12-02T01:07:19.7581964Z From https://github.com/jacobnewton04/SSP-fall26-project
+2026-12-02T01:07:19.7583153Z  * [new ref]         1bb0af21089171ddeca4529b280d2ebf0727cf47 -> origin/main
+2026-12-02T01:07:19.7592807Z ##[endgroup]
+2026-12-02T01:07:19.7593496Z ##[group]Determining the checkout info
+2026-12-02T01:07:19.7594244Z ##[endgroup]
+2026-12-02T01:07:19.7596504Z [command]/usr/bin/git sparse-checkout disable
+2026-12-02T01:07:19.7682466Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-02T01:07:19.7714204Z ##[group]Checking out the ref
+2026-12-02T01:07:19.7718719Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-02T01:07:20.5482036Z Switched to a new branch 'main'
+2026-12-02T01:07:20.5484784Z branch 'main' set up to track 'origin/main'.
+2026-12-02T01:07:20.5821190Z ##[endgroup]
+2026-12-02T01:07:20.5865183Z [command]/usr/bin/git log -1 --format=%H
+2026-12-02T01:07:20.5886968Z 1bb0af21089171ddeca4529b280d2ebf0727cf47
+2026-12-02T01:07:20.6096332Z ##[group]Run actions/setup-python@v5
+2026-12-02T01:07:20.6096573Z with:
+2026-12-02T01:07:20.6096730Z   python-version: 3.12
+2026-12-02T01:07:20.6096903Z   check-latest: false
+2026-12-02T01:07:20.6098352Z   token: ***
+2026-12-02T01:07:20.6098653Z   update-environment: true
+2026-12-02T01:07:20.6098835Z   allow-prereleases: false
+2026-12-02T01:07:20.6099006Z   freethreaded: false
+2026-12-02T01:07:20.6099167Z ##[endgroup]
+2026-12-02T01:07:20.7122014Z ##[group]Installed versions
+2026-12-02T01:07:20.7286565Z (node:2225) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T01:07:20.7287371Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T01:07:20.7287805Z Successfully set up CPython (3.12.16)
+2026-12-02T01:07:20.7288378Z ##[endgroup]
+2026-12-02T01:07:20.7578753Z ##[group]Run python -m pip install --upgrade pip
+2026-12-02T01:07:20.7579156Z [36;1mpython -m pip install --upgrade pip[0m
+2026-12-02T01:07:20.7579437Z [36;1mpip install pypdf PyYAML pandas pytest[0m
+2026-12-02T01:07:20.7649071Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:20.7649494Z env:
+2026-12-02T01:07:20.7649901Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7651723Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:20.7652618Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7652981Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7654224Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:20.7654739Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:20.7656039Z ##[endgroup]
+2026-12-02T01:07:21.4221008Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+2026-12-02T01:07:21.9017665Z Collecting pypdf
+2026-12-02T01:07:21.9650697Z   Downloading pypdf-7.2.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-02T01:07:22.0127621Z Collecting PyYAML
+2026-12-02T01:07:22.0284400Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-02T01:07:22.1347592Z Collecting pandas
+2026-12-02T01:07:22.1501479Z   Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-02T01:07:22.1874948Z Collecting pytest
+2026-12-02T01:07:22.2039763Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-02T01:07:22.3660740Z Collecting numpy>=2.0.2 (from pandas)
+2026-12-02T01:07:22.3819378Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-02T01:07:22.4158930Z Collecting python-dateutil>=2.9.0 (from pandas)
+2026-12-02T01:07:22.4312027Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-02T01:07:22.4527056Z Collecting iniconfig>=2 (from pytest)
+2026-12-02T01:07:22.4678754Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-12-02T01:07:22.4898791Z Collecting packaging>=24 (from pytest)
+2026-12-02T01:07:22.5048324Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-02T01:07:22.5407472Z Collecting pluggy<2,>=1.6 (from pytest)
+2026-12-02T01:07:22.5565321Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-12-02T01:07:22.5804470Z Collecting pygments>=2.15 (from pytest)
+2026-12-02T01:07:22.5963326Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T01:07:22.6271263Z Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+2026-12-02T01:07:22.6525183Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-02T01:07:22.6703434Z Downloading pypdf-7.2.0-py3-none-any.whl (428 kB)
+2026-12-02T01:07:22.7343387Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-02T01:07:22.7571799Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 31.5 MB/s  0:00:00
+2026-12-02T01:07:22.7773536Z Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+2026-12-02T01:07:22.9048506Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 94.5 MB/s  0:00:00
+2026-12-02T01:07:22.9207222Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+2026-12-02T01:07:22.9388074Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-12-02T01:07:22.9569233Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-12-02T01:07:22.9747605Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-02T01:07:23.1028902Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 122.5 MB/s  0:00:00
+2026-12-02T01:07:23.1192843Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-02T01:07:23.1452207Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-02T01:07:23.1509221Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 269.4 MB/s  0:00:00
+2026-12-02T01:07:23.1681661Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-02T01:07:23.1857642Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-02T01:07:23.2684954Z Installing collected packages: tzdata, PyYAML, pypdf, pygments, pluggy, packaging, numpy, iniconfig, python-dateutil, pytest, pandas
+2026-12-02T01:07:29.2621999Z 
+2026-12-02T01:07:29.2633462Z Successfully installed PyYAML-6.0.4 iniconfig-2.3.1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pluggy-1.7.0 pygments-2.21.0 pypdf-7.2.0 pytest-9.2.0 python-dateutil-4.0.0 tzdata-2026.6
+2026-12-02T01:07:29.3247214Z ##[group]Run pytest -v tests/test_extractor.py
+2026-12-02T01:07:29.3247466Z [36;1mpytest -v tests/test_extractor.py[0m
+2026-12-02T01:07:29.3276429Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:29.3276571Z env:
+2026-12-02T01:07:29.3276726Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3276978Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:29.3277220Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277436Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277652Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.3277875Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:29.3278084Z ##[endgroup]
+2026-12-02T01:07:29.5038407Z ============================= test session starts ==============================
+2026-12-02T01:07:29.5039402Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+2026-12-02T01:07:29.5039873Z cachedir: .pytest_cache
+2026-12-02T01:07:29.5040176Z rootdir: /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:29.5228992Z collecting ... collected 6 items
+2026-12-02T01:07:29.5229272Z 
+2026-12-02T01:07:29.5245979Z tests/test_extractor.py::test_load_documents_validation PASSED           [ 16%]
+2026-12-02T01:07:29.5249147Z tests/test_extractor.py::test_build_zero_shot_prompt PASSED              [ 33%]
+2026-12-02T01:07:29.5252330Z tests/test_extractor.py::test_build_few_shot_prompt PASSED               [ 50%]
+2026-12-02T01:07:29.5255582Z tests/test_extractor.py::test_build_chain_of_thought_prompt PASSED       [ 66%]
+2026-12-02T01:07:29.5275240Z tests/test_extractor.py::test_extract_kdes PASSED                        [ 83%]
+2026-12-02T01:07:29.5388910Z tests/test_extractor.py::test_log_llm_output PASSED                      [100%]
+2026-12-02T01:07:29.5389217Z 
+2026-12-02T01:07:29.5389384Z ============================== 6 passed in 0.03s ===============================
+2026-12-02T01:07:29.5593256Z ##[group]Run pytest -v tests/test_comparator.py
+2026-12-02T01:07:29.5593481Z [36;1mpytest -v tests/test_comparator.py[0m
+2026-12-02T01:07:29.5622674Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:29.5622821Z env:
+2026-12-02T01:07:29.5622978Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.5623221Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:29.5623459Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.5623683Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.5623896Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.5624269Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:29.5624450Z ##[endgroup]
+2026-12-02T01:07:29.6736281Z ============================= test session starts ==============================
+2026-12-02T01:07:29.6736958Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+2026-12-02T01:07:29.6737437Z cachedir: .pytest_cache
+2026-12-02T01:07:29.6737734Z rootdir: /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:29.6896751Z collecting ... collected 3 items
+2026-12-02T01:07:29.6896958Z 
+2026-12-02T01:07:29.6932805Z tests/test_comparator.py::test_load_yaml_files PASSED                    [ 33%]
+2026-12-02T01:07:29.6941133Z tests/test_comparator.py::test_compare_element_names PASSED              [ 66%]
+2026-12-02T01:07:29.7045065Z tests/test_comparator.py::test_compare_element_requirements PASSED       [100%]
+2026-12-02T01:07:29.7045375Z 
+2026-12-02T01:07:29.7045548Z ============================== 3 passed in 0.02s ===============================
+2026-12-02T01:07:29.7241284Z ##[group]Run pytest -v tests/test_executor.py
+2026-12-02T01:07:29.7241501Z [36;1mpytest -v tests/test_executor.py[0m
+2026-12-02T01:07:29.7271166Z shell: /usr/bin/bash -e {0}
+2026-12-02T01:07:29.7271311Z env:
+2026-12-02T01:07:29.7271477Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7271724Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-02T01:07:29.7271963Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272180Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272390Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-02T01:07:29.7272607Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-02T01:07:29.7272791Z ##[endgroup]
+2026-12-02T01:07:29.8369885Z ============================= test session starts ==============================
+2026-12-02T01:07:29.8370564Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+2026-12-02T01:07:29.8371120Z cachedir: .pytest_cache
+2026-12-02T01:07:29.8371413Z rootdir: /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:30.0529009Z collecting ... collected 4 items
+2026-12-02T01:07:30.0529286Z 
+2026-12-02T01:07:30.0548357Z tests/test_executor.py::test_load_text_files PASSED                      [ 25%]
+2026-12-02T01:07:30.0579165Z tests/test_executor.py::test_map_differences_to_rules PASSED             [ 50%]
+2026-12-02T01:07:30.0695483Z tests/test_executor.py::test_run_hadolint PASSED                         [ 75%]
+2026-12-02T01:07:30.0988701Z tests/test_executor.py::test_write_csv PASSED                            [100%]
+2026-12-02T01:07:30.0989072Z 
+2026-12-02T01:07:30.0989217Z ============================== 4 passed in 0.24s ===============================
+2026-12-02T01:07:30.1523298Z Post job cleanup.
+2026-12-02T01:07:30.2297117Z (node:2302) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T01:07:30.2297540Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T01:07:30.2416010Z Post job cleanup.
+2026-12-02T01:07:30.3039150Z [command]/usr/bin/git version
+2026-12-02T01:07:30.3074849Z git version 2.56.1
+2026-12-02T01:07:30.3100380Z Temporarily overriding HOME='/home/runner/work/_temp/eaadeff1-c706-4081-8c3c-593a8b66046f' before making global git config changes
+2026-12-02T01:07:30.3101107Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T01:07:30.3104351Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SSP-fall26-project/SSP-fall26-project
+2026-12-02T01:07:30.3139771Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T01:07:30.3169162Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T01:07:30.3430655Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T01:07:30.3473191Z http.https://github.com/.extraheader
+2026-12-02T01:07:30.3482650Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-02T01:07:30.3512259Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T01:07:30.3768037Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T01:07:30.3797931Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T01:07:30.4193697Z Cleaning up orphan processes
+2026-12-02T01:07:30.4481876Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
