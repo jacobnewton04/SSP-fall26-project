@@ -1,0 +1,27 @@
+name: Run test cases
+
+# GitHub cannot react to a local `git pull`; the tests instead run on every
+# push and pull request (which is what a contributor pulls), and on demand.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pypdf PyYAML pandas pytest
+      - name: Task-1 (Extractor) test cases
+        run: pytest -v tests/test_extractor.py
+      - name: Task-2 (Comparator) test cases
+        run: pytest -v tests/test_comparator.py
+      - name: Task-3 (Executor) test cases
+        run: pytest -v tests/test_executor.py

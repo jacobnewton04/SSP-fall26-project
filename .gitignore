@@ -1,0 +1,10 @@
+comp5700-venv/
+__pycache__/
+.pytest_cache/
+build/
+dockerfiles/
+dockerfiles.zip
+dokcerfiles.zip
+hadolint*.exe
+dockerfiles_extracted/
+outputs/.hadolint_cache/

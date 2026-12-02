@@ -1,0 +1,5 @@
+Centralized Logging,2.14 Ensure centralized and remote logging is configured
+Docker Authorization,2.13 Ensure that authorization for Docker client commands is enabled
+Docker Client Commands,2.12 Ensure that authorization for Docker client commands is enabled
+Docker Daemon,2.7 Ensure devicemapper storage driver is not used
+Logging,2.13 Ensure centralized and remote logging is configured
